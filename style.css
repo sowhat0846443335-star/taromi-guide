@@ -1,0 +1,90 @@
+:root{color-scheme:light;--wine:#52142f;--deep:#3d0d22;--cream:#fff6ea;--lilac:#dccbe8;--gold:#f2bd55;--ink:#3d0d22;--soft:#74485b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.65 Anuphan,"Sukhumvit Set","Noto Sans Thai",sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3,h4,dt,nav,.tips h4{font-family:Mitr,"Sukhumvit Set","Noto Sans Thai",sans-serif;font-weight:500}
+h1,h2,h3,h4,p,ol,ul,dl,dd{margin:0}
+h2{font-size:clamp(32px,4.6vw,48px);line-height:1.25}
+h3{font-size:24px;line-height:1.35}
+h4{font-size:18px;line-height:1.4}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px,calc((100vw - 1160px)/2))}
+.lead{font-size:18px;margin-top:6px}
+
+.hero{background:radial-gradient(circle at 12% 22%,var(--gold) 0 3px,transparent 4px),radial-gradient(circle at 86% 16%,var(--gold) 0 4px,transparent 5px),radial-gradient(circle at 78% 46%,var(--gold) 0 2px,transparent 3px),radial-gradient(circle at 20% 52%,var(--gold) 0 2px,transparent 3px),radial-gradient(ellipse 75% 34% at 50% 100%,var(--cream) 99%,transparent 100%),var(--wine);color:var(--cream);text-align:center;padding:clamp(36px,5vw,64px) 18px 0;overflow:hidden}
+.logo{width:min(440px,74vw);margin:0 auto}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.25;margin-top:20px}
+.hero p{max-width:34em;margin:8px auto 0;font-size:18px;text-wrap:balance}
+.cast{display:flex;justify-content:center;align-items:flex-end;max-width:1180px;margin:clamp(24px,4vw,44px) auto 0;padding-bottom:14px}
+.cast img{width:18%;margin-inline:-.7%;filter:none}
+.cast img:nth-child(2),.cast img:nth-child(5){margin-bottom:2.2%}
+.cast img:nth-child(3),.cast img:nth-child(4){margin-bottom:3.6%}
+
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:center;gap:clamp(2px,2vw,18px);background:var(--cream);border-bottom:2px solid var(--lilac)}
+nav a{padding:12px clamp(8px,2vw,16px);min-height:48px;text-decoration:none;white-space:nowrap;font-size:16px}
+nav a:hover{background:var(--lilac)}
+
+table{width:100%;border-collapse:collapse;margin-top:28px;table-layout:fixed}
+th,td{text-align:left;padding:20px 14px;border-bottom:2px solid var(--lilac);vertical-align:middle;font-size:clamp(16px,2vw,21px);line-height:1.4}
+thead th{font:500 17px/1.4 Mitr,"Sukhumvit Set",sans-serif;background:var(--wine);color:var(--cream);border:0;padding-block:14px}
+thead th:first-child{border-radius:16px 0 0 16px}thead th:last-child{border-radius:0 16px 16px 0}
+tbody th{font-family:Mitr,"Sukhumvit Set",sans-serif;font-weight:500}
+.tap{display:inline-flex;gap:6px;width:76px;vertical-align:middle}
+.tap i{width:22px;height:22px;border-radius:11px;background:var(--gold);border:3px solid var(--wine)}
+.tap .long{width:62px}
+
+.lilac{background:var(--lilac)}
+.lilac h3{margin-top:40px}
+.shots{list-style:none;padding:0;margin-top:18px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 24px;counter-reset:s}
+.shots li{counter-increment:s}
+.shots img{width:100%;max-width:240px;border:8px solid var(--wine);border-radius:22px}
+.shots p{margin-top:12px;max-width:240px;display:flex;gap:10px;line-height:1.5}
+.shots p::before,.steps li::before{content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--deep);font:500 17px/30px Mitr,sans-serif;text-align:center}
+.tips{margin-top:48px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--cream);border-radius:24px;overflow:hidden}
+.tips>div{padding:22px}
+.tips .must{background:var(--gold)}
+
+.wine{background:var(--wine);color:var(--cream)}
+.aihead,.helphead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
+.aihead img{width:clamp(110px,17vw,190px);margin-bottom:-22px;position:relative}
+.helphead img{width:clamp(100px,14vw,160px)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:8px}
+.sheet{background:var(--cream);color:var(--ink);border-radius:24px;padding:clamp(22px,3vw,36px)}
+.note{color:var(--soft)}
+.steps{list-style:none;padding:0;margin-top:18px;counter-reset:s;display:grid;gap:18px}
+.steps li{counter-increment:s;position:relative;padding-left:44px}
+.steps li::before{position:absolute;left:0;top:-1px}
+.steps b{background:var(--wine);color:var(--cream);font-weight:600;border-radius:8px;padding:2px 10px;white-space:nowrap}
+.steps small{display:block;font-size:15px;color:var(--soft);margin-top:4px;overflow-wrap:anywhere}
+.facts{list-style:none;padding:0;margin-top:32px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.facts li{border-top:3px solid var(--gold);padding-top:12px}
+
+dl{margin-top:8px}
+dl>div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:6px 32px;padding:22px 0;border-top:2px solid var(--lilac)}
+dt{font-size:20px;line-height:1.4}
+strong{font-weight:600}
+
+footer{background:var(--deep);color:var(--cream);display:flex;justify-content:space-between;align-items:center;gap:20px;padding:28px max(5vw,18px,calc((100vw - 1160px)/2))}
+footer img{width:130px}
+footer a{padding:10px 0}
+
+@media(max-width:820px){
+ .shots,.tips{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .two,.facts{grid-template-columns:minmax(0,1fr)}
+ .facts{gap:16px}
+}
+@media(max-width:600px){
+ body{font-size:16px}
+ .cast{flex-wrap:wrap;padding-inline:4px}
+ .cast img{width:31%;margin:0 .5% 6px!important}
+ .hero{background:radial-gradient(circle at 10% 14%,var(--gold) 0 3px,transparent 4px),radial-gradient(circle at 90% 30%,var(--gold) 0 3px,transparent 4px),radial-gradient(ellipse 120% 26% at 50% 100%,var(--cream) 99%,transparent 100%),var(--wine)}
+ th,td{padding:14px 8px}
+ .tap{display:flex;margin-bottom:6px}
+ .shots{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}
+ .shots img{border-width:5px;border-radius:16px}
+ .tips>div{padding:16px}
+ dl>div{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
