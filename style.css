@@ -49,6 +49,7 @@ th,td{text-align:left;padding:20px 14px;border-bottom:2px solid var(--lilac);ver
 thead th{font:500 17px/1.4 Mitr,"Sukhumvit Set",sans-serif;background:var(--wine);color:var(--cream);border:0;padding-block:14px}
 thead th:first-child{border-radius:16px 0 0 16px}thead th:last-child{border-radius:0 16px 16px 0}
 tbody th{font-family:Mitr,"Sukhumvit Set",sans-serif;font-weight:500}
+td small{display:block;font-size:15px;color:var(--soft);line-height:1.45;margin-top:2px}
 .tap{display:inline-flex;gap:6px;width:76px;vertical-align:middle}
 .tap i{width:22px;height:22px;border-radius:11px;background:var(--gold);border:3px solid var(--wine)}
 .tap .long{width:62px}
