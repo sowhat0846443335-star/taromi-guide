@@ -13,6 +13,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;600&family=Mitr:wght@500&display=swap">
 <link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module" src="model.js"></script>
 </head>
 <body>
 
@@ -31,10 +33,21 @@
 </header>
 
 <nav aria-label="หัวข้อในหน้านี้">
-  <a href="#button">ปุ่ม</a><a href="#cards">เปิดไพ่</a><a href="#ai">คุยกับ AI</a><a href="#help">แก้ปัญหา</a>
+  <a href="#model">ดู 3D</a><a href="#button">ปุ่ม</a><a href="#cards">เปิดไพ่</a><a href="#ai">คุยกับ AI</a><a href="#help">แก้ปัญหา</a>
 </nav>
 
 <main>
+<section id="model" class="band model">
+  <div id="stage"><p id="wait">กำลังโหลดโมเดล 3D</p></div>
+  <div class="panel">
+    <h2>ลองจับดูก่อน</h2>
+    <p class="lead">ลากเพื่อหมุนดูรอบเครื่อง แตะที่ตัวเครื่องเพื่อเปิดหรือปิดฝา</p>
+    <h3 id="ctitle">เลือกสี</h3>
+    <div id="swatches" role="group" aria-labelledby="ctitle"></div>
+    <div class="acts"><button type="button" id="lid" disabled>เปิดฝา</button><button type="button" id="snd" aria-pressed="true">เสียง: เปิด</button></div>
+  </div>
+</section>
+
 <section id="button" class="band">
   <h2>ปุ่มข้างเครื่อง</h2>
   <p class="lead">ปุ่มเดียวทำได้ 3 อย่าง และทำงานต่างกันในแต่ละโหมด</p>

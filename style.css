@@ -26,6 +26,24 @@ nav{position:sticky;top:0;z-index:5;display:flex;justify-content:center;gap:clam
 nav a{padding:12px clamp(8px,2vw,16px);min-height:48px;text-decoration:none;white-space:nowrap;font-size:16px}
 nav a:hover{background:var(--lilac)}
 
+button{font:inherit;color:inherit;cursor:pointer}
+.model{--tint:#ecd3da;background:var(--tint);transition:background .4s;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(28px,4vw,56px)}
+#stage{height:min(640px,78vh);position:relative;cursor:grab}
+#stage:active{cursor:grabbing}
+#stage canvas{position:absolute;inset:0;display:block}
+#wait{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px}
+.ready #wait{display:none}
+.panel h3{margin-top:26px}
+#swatches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+#swatches button{display:flex;align-items:center;gap:10px;min-height:48px;padding:6px 12px 6px 8px;border:2px solid transparent;border-radius:14px;background:var(--cream);text-align:left;font-size:16px;line-height:1.25}
+#swatches i{flex:none;width:32px;height:32px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(61,13,34,.22)}
+#swatches [aria-pressed=true]{border-color:var(--wine)}
+.acts{display:flex;gap:10px;margin-top:18px}
+.acts button{min-height:54px;padding:8px 24px;border-radius:16px;border:2px solid var(--wine);background:transparent;font-family:Mitr,"Sukhumvit Set",sans-serif;font-weight:500;white-space:nowrap}
+#lid{flex:1;background:var(--wine);color:var(--cream);font-size:20px}
+#lid:disabled{opacity:.55;cursor:default}
+#model :focus-visible{outline-color:var(--wine)}
+
 table{width:100%;border-collapse:collapse;margin-top:28px;table-layout:fixed}
 th,td{text-align:left;padding:20px 14px;border-bottom:2px solid var(--lilac);vertical-align:middle;font-size:clamp(16px,2vw,21px);line-height:1.4}
 thead th{font:500 17px/1.4 Mitr,"Sukhumvit Set",sans-serif;background:var(--wine);color:var(--cream);border:0;padding-block:14px}
@@ -75,7 +93,14 @@ footer a{padding:10px 0}
  .two,.facts{grid-template-columns:minmax(0,1fr)}
  .facts{gap:16px}
 }
+@media(max-width:820px){
+ .model{grid-template-columns:minmax(0,1fr);gap:12px;padding-top:16px}
+ #stage{height:min(460px,56vh)}
+}
 @media(max-width:600px){
+ #stage{height:360px}
+ nav{gap:0;justify-content:space-between;padding-inline:6px}
+ nav a{padding-inline:7px;font-size:15px}
  body{font-size:16px}
  .cast{flex-wrap:wrap;padding-inline:4px}
  .cast img{width:31%;margin:0 .5% 6px!important}
@@ -87,4 +112,4 @@ footer a{padding:10px 0}
  .tips>div{padding:16px}
  dl>div{grid-template-columns:minmax(0,1fr)}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.model{transition:none}}
