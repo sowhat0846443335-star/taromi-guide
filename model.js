@@ -68,7 +68,7 @@ snd.addEventListener('click', () => { sound = !sound; snd.setAttribute('aria-pre
 async function build() {
   const [T, { OrbitControls }, { RoomEnvironment }, buf] = await Promise.all([
     import('three'), import('three/addons/controls/OrbitControls.js'), import('three/addons/environments/RoomEnvironment.js'),
-    fetch('model.bin').then(r => { if (!r.ok) throw Error(r.status); return new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer(); })]);
+    fetch('model.bin?v=2').then(r => { if (!r.ok) throw Error(r.status); return new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer(); })]);
   const hl = new DataView(buf).getUint32(0, true), meta = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 4, hl))), geo = {};
   let o = 4 + hl;
   for (const [n, nv, ni] of meta) {
