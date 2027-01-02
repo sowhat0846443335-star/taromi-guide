@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>วิธีใช้ TAROMI</title>
-<meta name="description" content="คู่มือ TAROMI: ปุ่มกดและทัชจอ เปิดไพ่ คุยกับ AI ตั้งค่า Wi-Fi และวิธีแก้เมื่อมีปัญหา">
+<meta name="description" content="คู่มือ TAROMI: ปุ่มกดและทัชจอ เปิดไพ่ เลี้ยงแมว คุยกับ AI ตั้งค่า Wi-Fi และวิธีแก้เมื่อมีปัญหา">
 <meta property="og:title" content="วิธีใช้ TAROMI">
 <meta property="og:description" content="เปิดไพ่กับเพื่อนประจำตัว คุยกับ AI และวิธีแก้เมื่อมีปัญหา">
 <meta name="theme-color" content="#52142f">
@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;600&family=Mitr:wght@500&display=swap">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 <script type="module" src="model.js?v=2"></script>
 </head>
@@ -33,7 +33,7 @@
 </header>
 
 <nav aria-label="หัวข้อในหน้านี้">
-  <a href="#model">ดู 3D</a><a href="#button">ปุ่ม</a><a href="#cards">เปิดไพ่</a><a href="#ai">คุยกับ AI</a><a href="#help">แก้ปัญหา</a>
+  <a href="#model">ดู 3D</a><a href="#button">ปุ่ม</a><a href="#cards">เปิดไพ่</a><a href="#pet">เลี้ยงแมว</a><a href="#ai">คุยกับ AI</a><a href="#help">แก้ปัญหา</a>
 </nav>
 
 <main>
@@ -69,8 +69,8 @@
   <ol class="shots">
     <li><img src="img/lang.png" width="240" height="320" alt="หน้าจอเลือกภาษาไทยหรืออังกฤษ"><p>เลือกภาษา</p></li>
     <li><img src="img/friend.png" width="240" height="320" alt="หน้าจอเลือกเพื่อนทั้ง 6 ตัว"><p>ตอบคำถามเพื่อหาเพื่อนประจำตัว หรือเลือกเพื่อนเอง</p></li>
-    <li><img src="img/name.png" width="240" height="320" alt="หน้าจอตั้งชื่อพร้อมแป้นพิมพ์ไทย"><p>ตั้งชื่อที่อยากให้เพื่อนเรียก</p></li>
-    <li><img src="img/home.png" width="240" height="320" alt="หน้าแรกพร้อมเพื่อนและปุ่มเปิดไพ่"><p>ถึงหน้าแรก พร้อมเปิดไพ่</p></li>
+    <li><img src="img/name.png?v=2" width="240" height="320" alt="หน้าจอตั้งชื่อพร้อมแป้นพิมพ์ไทย"><p>ตั้งชื่อที่อยากให้เพื่อนเรียก</p></li>
+    <li><img src="img/home.png?v=2" width="240" height="320" alt="หน้าแรกพร้อมเพื่อนและปุ่มเปิดไพ่"><p>ถึงหน้าแรก พร้อมเปิดไพ่</p></li>
   </ol>
 
   <h3>ทุกครั้งที่อยากถาม</h3>
@@ -87,6 +87,22 @@
     <div><h4>จอดับ</h4><p>ไม่แตะ 1 นาที จอจะดับเอง แตะหนึ่งครั้งเพื่อปลุก</p></div>
     <div class="must"><h4>ใส่การ์ด SD ไว้เสมอ</h4><p>คำทำนายทั้งหมดอยู่ในการ์ด</p></div>
   </div>
+</section>
+
+<section id="pet" class="band">
+  <h2>เลี้ยงแมว</h2>
+  <p class="lead">พักจากไพ่มาดูแลแมวดำตัวน้อย ไม่ต้องใช้เน็ต</p>
+  <ol class="shots">
+    <li><img src="img/pet_menu.png" width="240" height="320" alt="หน้าเมนู มีปุ่มเลี้ยงแมวมุมขวาล่าง" loading="lazy"><p>แตะปุ่มสามขีดที่หน้าแรก แล้วแตะเลี้ยงแมว</p></li>
+    <li><img src="img/pet_feed.png" width="240" height="320" alt="แมวกำลังกินปลา" loading="lazy"><p>แถบสี่อันด้านบนบอกความอิ่ม ความสนุก ความสะอาด และแรง อันไหนเหลือน้อยให้เติมอันนั้น</p></li>
+    <li><img src="img/pet_play.png" width="240" height="320" alt="แมวกระโดดเล่นลูกบอล" loading="lazy"><p>แตะปุ่มด้านล่างเพื่อดูแล ถ้าแมวอยากได้อะไรจะคิดเป็นรูปให้เห็น</p></li>
+    <li><img src="img/pet_sleep.png" width="240" height="320" alt="แมวหลับในห้องมืด" loading="lazy"><p>ง่วงก็ให้นอน แตะปุ่มเดิมอีกครั้งเพื่อปลุก</p></li>
+  </ol>
+  <ul class="facts">
+    <li>แมวหิวและโตขึ้นต่อไปแม้จอดับ ถ้าถอดไฟ เวลาของแมวจะหยุดรอ</li>
+    <li>ปล่อยไว้นานแมวอาจป่วย แต่ไม่ตาย กดรักษาแล้วหาย</li>
+    <li>คืนค่าโรงงานแล้วแมวจะเริ่มใหม่ตั้งแต่วันแรก</li>
+  </ul>
 </section>
 
 <section id="ai" class="band wine">
@@ -129,7 +145,7 @@
     <div><dt>เปลี่ยน Wi-Fi หรือย้ายบ้าน</dt><dd>ในโหมด AI กดปุ่มหรือแตะจอค้าง 3 วินาที ถ้าต่อ Wi-Fi เดิมไม่ได้ รอประมาณ 1 นาที หน้าตั้งค่าจะขึ้นเอง</dd></div>
     <div><dt>คำทำนายขึ้นเป็นรหัสแทนข้อความ</dt><dd>เครื่องอ่านการ์ดไม่ได้ ให้ถอดไฟแล้วเสียบการ์ดใหม่</dd></div>
     <div><dt>เครื่องค้าง</dt><dd>ถอดสาย USB และแบตเตอรี่ประมาณ 10 วินาที แล้วต่อใหม่</dd></div>
-    <div><dt>อยากเริ่มใหม่ทั้งหมด</dt><dd>เลือกคืนค่าโรงงานในเมนู <strong>เพื่อน ชื่อ และ Wi-Fi ที่ตั้งไว้ในเครื่องจะถูกลบทั้งหมด</strong></dd></div>
+    <div><dt>อยากเริ่มใหม่ทั้งหมด</dt><dd>เลือกคืนค่าโรงงานในเมนู <strong>เพื่อน ชื่อ แมว และ Wi-Fi ที่ตั้งไว้ในเครื่องจะถูกลบทั้งหมด</strong></dd></div>
   </dl>
 </section>
 </main>
